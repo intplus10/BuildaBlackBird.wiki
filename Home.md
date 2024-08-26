@@ -1,7 +1,9 @@
 # Welcome to the BuildaBlackBird wiki!
 
-As an upgrade for my Trident I choose the Archetype Blackbird toolhead design. Because it is kind of a beta state there is little to no guide available. I would like to share my experiences with you how to build it.
+As an upgrade for my Trident I choose the Archetype Blackbird toolhead design. Because it is kind of a beta st
+ate there is little to no guide available. I would like to share my experiences with you how to build it.  
 
+![20240826_211015](https://github.com/user-attachments/assets/80f36525-879b-4996-8141-7ee1923be602)
 ## Why build it?  
 * It is lighter than StealthBurner. Full assembly with motor and cables and CAN board SB 500g vs ABB 350g.  
 * Supports the popular hotends.  
