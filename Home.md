@@ -2,7 +2,21 @@
 
 As an upgrade for my Trident I choose the Archetype Blackbird toolhead design. Because it is kind of a beta state there is little to no guide available. I would like to share my experiences with you how to build it.
 
+## Why build it?  
+* It is lighter than StealthBurner. Full assembly with motor and cables and CAN board SB 500g vs ABB 350g.  
+* Supports the popular hotends.  
+* Supports the popular extruders.  
+* Supports a CAN toolhead board (EBB36).  
+* Simple prints, easy assembly.  
+* Looking cool.  
 
+## Why not build it?  
+* The part cooling duckt is sooo low it can hit and rip your model off the bed even during normal "curling up" effect.
+* The hotend fan is smaller than I would like. But if it works... 😄  
+* Does not support umbilical and dragchain out of the box.  
+* Unpopular/hard to source parts in the BOM (M3 square nuts, M2 or M2.5 mm screws, 4 mm OD steel tube).
+
+## Table of contents:
 1. Model files and deviations - What is the recommended and where to change it  
 2. Printing - Some advice  
 3. Sourcing and deviations - What is the recommended and where is possible to deviate from it  
